@@ -1,0 +1,7 @@
+{
+  "name": "Copy of ExamPro AI Summarizer",
+  "description": "An intelligent exam preparation tool that summarizes various document types, generates customized quizzes, and provides detailed performance analytics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
